@@ -1,0 +1,106 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f4f4;
+}
+
+/* Container */
+.container {
+  width: 400px;
+  margin: 50px auto;
+  padding: 20px;
+  background: lightskyblue;
+  border-radius: 10px;
+  text-align: center;
+}
+
+/* Inputs */
+input[type="text"] {
+  padding: 9px;
+  width: 70%;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+
+}
+
+/* Buttons */
+button {
+  padding: 10px;
+  margin-left: 5px;
+  cursor: pointer;
+  border-radius: 8px;
+  margin-right: 12px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: white;
+  margin: 10px;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.btn-add {
+  background: red;
+  color: white;
+  border-radius: 8px;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: gray;
+
+}
+
+.todo-text {
+  margin-left: 10px;
+  flex: 1;
+  text-align: center;
+}
+
+.container ul li input[type="checkbox"] {
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+  margin-top: 3px;
+
+}
+
+.todo-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.todo-buttons {
+  margin-top: 3px;
+}
+
+/* DARK MODE WHOLE PAGE */
+body.dark {
+  background: #121212;
+  color: white;
+}
+
+body.dark .container {
+  background: #2a2929;
+}
+
+body.dark li {
+  background: #3a3a3a;
+  color: white;
+}
+
+
+body.dark .completed {
+  color: #888888;
+}
+
+body.dark .btn-add {
+  background-color: #ef4444;
+  color: #fff;
+}
